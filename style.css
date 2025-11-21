@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+}
+section{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 30px;
+    display: flex;
+    gap:  10px;
+    flex-direction: column;
+}
+.infos{
+    display: flex;
+    justify-content: space-between;
+}
+.info{
+    border: 2px solid rgb(66, 65, 65);
+    padding: 8px 16px;
+    border-radius: 10px;
+    outline: none;
+}
+.board{
+    height: 100vh;
+    border: 2px solid rgb(66, 65, 65);
+    overflow: hidden;
+    flex-grow: 1;
+    border-radius: 5px;
+    display: grid;
+   grid-template-columns: repeat(auto-fill, minmax(20px,1fr));
+   grid-template-rows: repeat(auto-fill, minmax(20px,1fr));
+   
+}
+.block{
+    border: 1px solid rgb(66, 65, 65);
+   
+}
+.fill{
+    background-color: antiquewhite;
+    border-radius: 20px;
+}
+
+.food{
+    background-color: red;
+    border-radius: 20px;
+}
+.modal{
+color: aliceblue;
+   height: 100vh;
+   width: 100vw;
+   position:fixed;
+   background-color: #918f8f87;
+   top: 0;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   backdrop-filter: blur(4px);
+}
+
+.modal .startGame{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.modal .startGame button,.gameOver button{
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background-color: brown;
+}
+.gameOver{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    display: none;
+}
+
+
+button:active{
+    scale: 0.95;
+}
+
